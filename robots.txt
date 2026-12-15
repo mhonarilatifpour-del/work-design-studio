@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mhonarilatifpour-del.github.io/work-design-studio/sitemap.xml
