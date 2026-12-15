@@ -1,50 +1,98 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="کتابخانه‌ای از راهنماهای عملی، ابزارهای رایگان و چارچوب‌های تصمیم‌گیری برای کار بهتر با داده و هوش مصنوعی.">
-<meta name="theme-color" content="#102c3b">
-<title>Work Design Studio | از مسئله تا راه‌حل</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="راهنماهای عملی، ابزارهای قابل استفاده و چارچوب‌های تصمیم‌گیری برای مدیریت داده، تحلیل و استفاده مسئولانه از هوش مصنوعی.">
+<meta name="theme-color" content="#1f5bff">
+<title>Work Design Studio | مهارت و ابزار برای مسئله‌های واقعی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="wd-v3 wd-home">
-<div class="announcement"><div class="wd-container"><span>WORK DESIGN STUDIO</span><b>راهنماها و ابزارهای کاربردی برای کار روشن‌تر</b><a href="resources.html">ورود به کتابخانه ←</a></div></div>
-<header class="site-header"><div class="header-inner">
-<a class="brand" href="index.html" aria-label="Work Design Studio"><span class="brand-mark">W</span><span>WORK<span class="brand-light"> DESIGN</span><small>MAKE WORK CLEARER</small></span></a>
-<button class="nav-toggle" aria-label="بازکردن منو" aria-expanded="false">☰</button>
-<nav class="main-nav"><a class="active" href="index.html">خانه</a><a href="resources.html">کتابخانه</a><a href="#learning">حوزه‌ها</a><a href="#method">رویکرد ما</a></nav>
-<a class="header-cta" href="resources.html">کاوش منابع <span>←</span></a>
-</div></header>
+<body>
+<div class="bar"><b>کتابخانه Work Design Studio</b> — راهنماها و ابزارهای کاربردی برای کار بهتر با داده و فناوری. <a href="resources.html">مشاهده منابع</a></div>
+<header><div class="wrap"><nav id="nav">
+<a class="logo" href="index.html"><i></i>WORK DESIGN</a>
+<div class="links"><a href="#learn">منابع کاربردی</a><a href="#paths">حوزه‌ها</a><a href="resources.html#calculator">ابزارهای رایگان</a><a href="#faq">سوالات متداول</a></div>
+<div class="right"><a class="login" href="resources.html">کتابخانه</a><a class="btn sm" href="resources.html">شروع از اینجا</a></div>
+<button class="menu" aria-label="باز و بسته کردن منو" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">منو</button>
+</nav></div></header>
 <main>
-<section class="wd-maven-hero"><div class="wd-container wd-maven-hero-grid">
-<div class="wd-maven-copy"><div class="v3-eyebrow"><i></i> PRACTICAL KNOW-HOW · DATA · AI</div>
-<h1>مهارت و ابزار درست،<br><em>برای مسئله واقعی.</em></h1>
-<p>راهنماهای گام‌به‌گام، ابزارهای کوچک و چارچوب‌های تصمیم‌گیری برای سامان‌دهی داده‌ها، تحلیل بهتر و استفاده سنجیده از هوش مصنوعی؛ بدون پیچیدگی غیرضروری.</p>
-<div class="wd-maven-actions"><a class="wd-maven-btn primary" href="resources.html">مشاهده کتابخانه <span>←</span></a><a class="wd-maven-btn secondary" href="guides/excel-file-audit.html">شروع با راهنمای منتخب</a></div>
-<div class="wd-maven-proof"><span><b>01</b> راهنمای عملی</span><span><b>02</b> ابزار قابل استفاده</span><span><b>03</b> تصمیم آگاهانه</span></div></div>
-<div class="wd-maven-visual"><div class="wd-maven-visual-top"><span>WORK DESIGN / FIELD NOTES</span><span>ISSUE 01</span></div><div class="wd-maven-dashboard"><div class="wd-dash-head"><span>DATA WORKSPACE</span><b>● LIVE CONCEPT</b></div><div class="wd-dash-title">از داده خام<br>تا دید روشن</div><div class="wd-dash-bars"><i style="height:34%"></i><i style="height:57%"></i><i style="height:46%"></i><i style="height:78%"></i><i style="height:62%"></i><i style="height:92%"></i><i style="height:72%"></i></div><div class="wd-dash-foot"><span>STRUCTURE</span><span>ANALYZE</span><span>DECIDE</span></div></div><div class="wd-visual-note"><small>THE PRACTICAL WAY</small><strong>کمتر آشفتگی.<br>بیشتر وضوح.</strong><span>داده · ابزار · تصمیم</span></div><div class="wd-visual-caption">A CLEARER WAY TO WORK WITH DATA</div></div>
+<section class="hero"><div class="wrap grid">
+<div><span class="tag">WORK DESIGN STUDIO · PRACTICAL KNOW-HOW</span>
+<h1>مهارت و ابزار درست،<br>برای <span style="color:var(--brand)">مسئله واقعی.</span></h1>
+<p class="lead">راهنماهای گام‌به‌گام، ابزارهای کوچک و چارچوب‌های تصمیم‌گیری برای سامان‌دهی داده‌ها، تحلیل بهتر و استفاده سنجیده از هوش مصنوعی؛ بدون پیچیدگی غیرضروری.</p>
+<div class="cta"><a class="btn" href="resources.html">ورود به کتابخانه منابع</a><a class="btn ghost" href="guides/excel-file-audit.html">مطالعه راهنمای منتخب</a></div>
+<div class="proof"><div class="avatars" aria-hidden="true"><span></span><span></span><span></span></div><span>محتوای کاربردی، بدون نیاز به ثبت‌نام و بدون ادعای غیرواقعی</span></div></div>
+<div class="shot" aria-label="تصویرسازی مفهومی مسیر داده تا تصمیم"><div class="shot-inner"><small>FROM DATA TO DECISION</small><strong>از داده خام<br>تا دید روشن</strong><div class="shot-bars"><i style="height:34%"></i><i style="height:58%"></i><i style="height:45%"></i><i style="height:82%"></i><i style="height:66%"></i><i style="height:94%"></i></div></div></div>
 </div></section>
-<section class="wd-trust-strip"><div class="wd-container"><span>در این کتابخانه پیدا می‌کنید:</span><b>راهنماهای اجرایی</b><i></i><b>محاسبه‌گرهای رایگان</b><i></i><b>چک‌لیست‌های تصمیم</b><i></i><b>نمونه‌ها و الگوها</b></div></section>
-<section class="wd-container wd-home-section" id="learning">
-<div class="wd-home-heading"><div><div class="v3-eyebrow">EXPLORE BY TOPIC</div><h2>از مسئله‌ای که دارید شروع کنید.</h2><p>به‌جای انبوه مطالب پراکنده، سراغ راهنمای متناسب با کارتان بروید.</p></div><a href="resources.html" class="v3-all-link">همه منابع <span>←</span></a></div>
-<div class="wd-topic-grid">
-<a class="wd-topic-card topic-data" href="guides/excel-file-audit.html"><div class="wd-topic-art"><span>01</span><b>DATA<br>MANAGEMENT</b><i>▤</i></div><div class="wd-topic-body"><small>مدیریت داده</small><h3>فایل‌ها و داده‌های پراکنده</h3><p>فهرست‌برداری، استانداردسازی، پاک‌سازی و کنترل کیفیت فایل‌ها و جدول‌ها.</p><strong>مشاهده راهنماها ←</strong></div></a>
-<a class="wd-topic-card topic-analysis" href="resources.html#calculator"><div class="wd-topic-art"><span>02</span><b>ANALYSIS<br>& DECISIONS</b><i>⌁</i></div><div class="wd-topic-body"><small>تحلیل و تصمیم</small><h3>از اطلاعات تا تصمیم</h3><p>انتخاب شاخص، سنجش عملکرد و استفاده از ابزارهای ساده برای تصمیم بهتر.</p><strong>استفاده از ابزارها ←</strong></div></a>
-<a class="wd-topic-card topic-ai" href="guides/ai-output-review.html"><div class="wd-topic-art"><span>03</span><b>APPLIED<br>ARTIFICIAL INTELLIGENCE</b><i>✳</i></div><div class="wd-topic-body"><small>هوش مصنوعی کاربردی</small><h3>استفاده مسئولانه از AI</h3><p>طراحی درخواست، ارزیابی پاسخ، راستی‌آزمایی و حفاظت از اطلاعات.</p><strong>مطالعه راهنما ←</strong></div></a>
+<section><div class="wrap"><div class="sec-head"><h2>محتوای ویژه</h2><p class="mute">برای شروع، سراغ راهنماها و ابزارهایی بروید که همین حالا قابل استفاده‌اند.</p></div>
+<div class="feat">
+<a class="card" href="guides/excel-file-audit.html"><div class="thumb excel"></div><span class="tag">راهنمای رایگان · مدیریت داده</span><h3>سامان‌دهی فایل‌های پراکنده Excel</h3><p class="mute">فهرست‌برداری، تعیین نسخه مرجع، استانداردسازی ستون‌ها و کنترل کیفیت داده.</p><span class="more">مطالعه راهنما ←</span></a>
+<a class="card" href="guides/ai-output-review.html"><div class="thumb ai"></div><span class="tag">راهنمای رایگان · هوش مصنوعی</span><h3>چطور خروجی AI را ارزیابی کنیم؟</h3><p class="mute">بررسی ادعاها، کنترل منابع، آزمایش خروجی و حفاظت از اطلاعات حساس.</p><span class="more">مطالعه راهنما ←</span></a>
+<a class="card" href="resources.html#calculator"><div class="thumb tools"></div><span class="tag">ابزار رایگان · محاسبه‌گر</span><h3>محاسبه زمان کارهای تکراری</h3><p class="mute">برآورد زمان مصرف‌شده در هفته، ماه و سال برای یک فعالیت مشخص.</p><span class="more">استفاده از ابزار ←</span></a>
+</div></div></section>
+<section style="background:var(--card)"><div class="wrap"><div class="sec-head"><h2>دو راه برای شروع</h2><p class="mute">بسته به نیازتان، می‌توانید از یک راهنمای مرحله‌ای یا یک ابزار مستقل شروع کنید.</p></div>
+<div class="split">
+<div class="card"><span class="tag">LEARN / راهنمای عملی</span><h2>مسئله را بفهمید و مرحله‌به‌مرحله حل کنید.</h2><p class="mute">راهنماها برای کارهایی هستند که به توضیح، تصمیم‌گیری و کنترل چندمرحله‌ای نیاز دارند؛ از سامان‌دهی فایل‌ها تا ارزیابی خروجی AI.</p><a class="btn" href="resources.html">دیدن راهنماها</a></div>
+<div class="card dark"><span class="tag" style="color:#ffcb59">APPLY / ابزار قابل استفاده</span><h2>یک محاسبه یا بررسی را همین حالا انجام دهید.</h2><p style="opacity:.8">ابزارهای کوچک و چک‌لیست‌ها برای برآورد، مقایسه و تصمیم اولیه؛ بدون ثبت‌نام و بدون نصب نرم‌افزار.</p><a class="btn" href="resources.html#calculator">رفتن به ابزارها</a></div>
+</div></div></section>
+<section id="paths"><div class="wrap"><div class="sec-head"><h2>حوزه‌های کاری ما</h2><p class="mute">محتوا بر اساس مسئله دسته‌بندی می‌شود، نه بر اساس فهرست بی‌پایان ابزارها.</p></div>
+<div class="paths">
+<a class="card" href="guides/excel-file-audit.html"><span class="tag">01 · DATA MANAGEMENT</span><h3>مدیریت داده و فایل‌ها</h3><p class="mute">سامان‌دهی فایل‌ها، استانداردسازی، پاک‌سازی و کنترل کیفیت.</p><span class="more">مشاهده راهنما ←</span></a>
+<a class="card" href="resources.html#calculator"><span class="tag">02 · ANALYSIS</span><h3>تحلیل و تصمیم‌گیری</h3><p class="mute">شاخص‌ها، سنجش عملکرد، محاسبه‌گرها و چارچوب‌های تصمیم.</p><span class="more">مشاهده ابزارها ←</span></a>
+<a class="card" href="guides/ai-output-review.html"><span class="tag">03 · APPLIED AI</span><h3>هوش مصنوعی کاربردی</h3><p class="mute">تعریف درخواست، ارزیابی خروجی، راستی‌آزمایی و ایمنی داده.</p><span class="more">مشاهده راهنما ←</span></a>
+<a class="card" href="resources.html#checklist"><span class="tag">04 · WORK DESIGN</span><h3>طراحی بهتر کار</h3><p class="mute">شناخت مسئله، ساده‌سازی کارهای تکراری و انتخاب روش متناسب.</p><span class="more">مشاهده چک‌لیست ←</span></a>
+</div></div></section>
+<section style="background:var(--card)"><div class="wrap"><div class="sec-head"><h2>در این کتابخانه چه پیدا می‌کنید؟</h2><p class="mute">قالب‌های محتوایی روشن و قابل تشخیص؛ هرکدام با کاربرد مشخص.</p></div>
+<div class="logos"><span>راهنماهای مرحله‌ای</span><span>محاسبه‌گرهای ساده</span><span>چک‌لیست‌های تصمیم</span><span>الگوها و نمونه‌ها</span><span>یادداشت‌های تحلیلی</span></div>
 </div></section>
-<section class="wd-feature-band"><div class="wd-container"><div class="wd-home-heading"><div><div class="v3-eyebrow">START HERE / FEATURED GUIDE</div><h2>یک نقطه شروع کاربردی</h2><p>راهنمای منتخب برای یکی از مسئله‌های پرتکرار کار با داده.</p></div><span class="wd-issue">FIELD GUIDE 001</span></div>
-<a class="wd-feature-card" href="guides/excel-file-audit.html"><div class="wd-feature-graphic"><div class="wd-file-stack"><i> XLSX </i><i> XLSX </i><i> CSV </i><b>DATA<br>FILES</b></div><span>ORGANIZE BEFORE YOU ANALYZE</span></div><div class="wd-feature-copy"><div class="v3-tags"><span>رایگان</span><span>Excel</span><span>مدیریت داده</span></div><h3>چطور فایل‌های پراکنده Excel را سامان‌دهی کنیم؟</h3><p>یک روش مرحله‌ای برای شناخت فایل‌ها، تعیین نسخه مرجع، یکسان‌سازی ساختار، پاک‌سازی و کنترل خروجی.</p><ul><li>فهرست‌برداری و تعیین مالک فایل</li><li>استانداردسازی نام ستون‌ها و قالب‌ها</li><li>کنترل کیفیت پیش از استفاده از داده</li></ul><b>مطالعه راهنمای کامل <span>←</span></b></div></a></div></section>
-<section class="wd-container wd-home-section">
-<div class="wd-home-heading"><div><div class="v3-eyebrow">TOOLS YOU CAN USE</div><h2>ابزارهای کوچک با کاربرد مشخص.</h2><p>به‌جای وعده‌های بزرگ، ابزارهایی که همین حالا می‌توانید امتحان کنید.</p></div><a href="resources.html#tools" class="v3-all-link">همه ابزارها ←</a></div>
-<div class="wd-mini-tools">
-<a href="resources.html#calculator"><span>01 / CALCULATOR</span><b>◷</b><h3>محاسبه‌گر زمان کارهای تکراری</h3><p>برآورد زمان مصرف‌شده در هفته، ماه و سال.</p><strong>محاسبه زمان ←</strong></a>
-<a href="resources.html#checklist"><span>02 / CHECKLIST</span><b>✓</b><h3>ارزیابی آمادگی برای خودکارسازی</h3><p>بررسی ثبات فرایند، ریسک و نیاز به کنترل انسانی.</p><strong>بررسی چک‌لیست ←</strong></a>
-<a href="guides/ai-output-review.html"><span>03 / AI QUALITY</span><b>✳</b><h3>راهنمای ارزیابی خروجی AI</h3><p>پنج مرحله برای کاهش خطا و استفاده مسئولانه.</p><strong>مطالعه راهنما ←</strong></a>
+<section id="learn"><div class="wrap"><div class="sec-head"><h2>منابع منتشرشده</h2><p class="mute">فقط مواردی نمایش داده می‌شوند که صفحه یا ابزار واقعی آن‌ها آماده است.</p></div>
+<div class="tabs" role="tablist" aria-label="نوع منبع"><button type="button" role="tab" aria-selected="true" data-kind="all">همه منابع</button><button type="button" role="tab" aria-selected="false" data-kind="guide">راهنماها</button><button type="button" role="tab" aria-selected="false" data-kind="tool">ابزارها</button></div>
+<div class="chips" aria-label="دسته‌بندی"><button type="button" aria-selected="true" data-topic="all">همه موضوعات</button><button type="button" aria-selected="false" data-topic="data">مدیریت داده</button><button type="button" aria-selected="false" data-topic="ai">هوش مصنوعی</button><button type="button" aria-selected="false" data-topic="work">طراحی کار</button></div>
+<div class="courses" id="resource-list">
+<a class="card resource-card" data-kind="guide" data-topic="data" href="guides/excel-file-audit.html"><div class="thumb excel"></div><span class="tag">راهنمای ۰۰۱ · رایگان</span><h3>سامان‌دهی فایل‌های پراکنده Excel</h3><p class="mute">ممیزی فایل‌ها، تعیین نسخه مرجع، استانداردسازی و کنترل کیفیت.</p><div class="meta"><span>متنی</span><span>مدیریت داده</span></div><span class="more">مطالعه ←</span></a>
+<a class="card resource-card" data-kind="guide" data-topic="ai" href="guides/ai-output-review.html"><div class="thumb ai"></div><span class="tag">راهنمای ۰۰۲ · رایگان</span><h3>ارزیابی و راستی‌آزمایی خروجی AI</h3><p class="mute">چطور ادعاها، منابع، محاسبات و ریسک اطلاعات را بررسی کنیم.</p><div class="meta"><span>متنی</span><span>هوش مصنوعی</span></div><span class="more">مطالعه ←</span></a>
+<a class="card resource-card" data-kind="tool" data-topic="work" href="resources.html#calculator"><div class="thumb tools"></div><span class="tag">ابزار ۰۰۱ · رایگان</span><h3>محاسبه‌گر زمان کارهای تکراری</h3><p class="mute">برآورد زمان مصرف‌شده با تعداد تکرار و مدت هر بار.</p><div class="meta"><span>ابزار تعاملی</span><span>بهره‌وری</span></div><span class="more">استفاده ←</span></a>
+<a class="card resource-card" data-kind="tool" data-topic="work" href="resources.html#checklist"><div class="thumb tools"></div><span class="tag">چک‌لیست ۰۰۱ · رایگان</span><h3>آیا این کار را باید خودکار کرد؟</h3><p class="mute">سنجش ثبات فرایند، ریسک و نیاز به کنترل انسانی.</p><div class="meta"><span>چک‌لیست</span><span>طراحی کار</span></div><span class="more">بررسی ←</span></a>
+</div><p id="resource-empty" class="mute" hidden style="margin-top:20px">موردی در این دسته پیدا نشد.</p>
+<p style="margin-top:28px"><a class="btn ghost" href="resources.html">مشاهده کتابخانه کامل</a></p>
 </div></section>
-<section class="wd-method-band" id="method"><div class="wd-container wd-method-layout"><div><div class="v3-eyebrow">OUR PRINCIPLES</div><h2>ابزار، نقطه شروع نیست؛<br><em>مسئله نقطه شروع است.</em></h2><p>هر محتوا باید مسئله مشخص، مراحل روشن و محدودیت‌های صادقانه داشته باشد. راه‌حل ساده و قابل نگهداری، اغلب از ابزار پیچیده بهتر است.</p><a href="resources.html" class="wd-maven-btn light">آشنایی با کتابخانه ←</a></div><div class="wd-method-steps"><div><b>01</b><strong>تعریف مسئله</strong><small>نیاز و خروجی مورد انتظار</small></div><div><b>02</b><strong>انتخاب روش</strong><small>ساده‌ترین ابزار متناسب</small></div><div><b>03</b><strong>اجرا و کنترل</strong><small>بررسی نتیجه و محدودیت</small></div><div><b>04</b><strong>بهبود</strong><small>یادگیری و تکرارپذیری</small></div></div></div></section>
-<section class="wd-container wd-home-section wd-editorial-note"><div><div class="v3-eyebrow">EDITORIAL STANDARD</div><h2>محتوای واقعی، نه ویترین ساختگی.</h2><p>در این نسخه فقط راهنماها و ابزارهای منتشرشده نمایش داده می‌شوند. دوره آموزشی، محصول پولی یا خدمت سازمانی زمانی اضافه خواهد شد که محتوا و فرایند تحویل آن واقعاً آماده باشد.</p></div><a href="resources.html">مشاهده منابع منتشرشده ←</a></section>
+<section style="background:var(--hero)"><div class="wrap"><div class="sec-head"><h2>رویکرد ما: از مسئله تا راه‌حل</h2><p class="mute">قرار نیست هر مسئله‌ای با ابزار پیچیده یا هوش مصنوعی حل شود.</p></div>
+<div class="steps-grid">
+<div class="card"><b>۰۱</b><h3>تعریف مسئله</h3><p class="mute">هدف و خروجی مورد انتظار را روشن می‌کنیم.</p></div>
+<div class="card"><b>۰۲</b><h3>انتخاب روش</h3><p class="mute">ساده‌ترین ابزار متناسب با نیاز را انتخاب می‌کنیم.</p></div>
+<div class="card"><b>۰۳</b><h3>اجرا و کنترل</h3><p class="mute">نتیجه را با معیار روشن بررسی می‌کنیم.</p></div>
+<div class="card"><b>۰۴</b><h3>بهبود</h3><p class="mute">روش را مستند و قابل تکرار می‌کنیم.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="case"><div><span class="tag">اصل تحریریه</span><h2 style="margin-top:8px">محتوای واقعی، نه ویترین ساختگی.</h2><p class="mute" style="margin-top:14px">در این نسخه دوره ویدیویی، مدرس، نظر مشتری، آمار موفقیت، تعرفه اشتراک یا مطالعه موردی ساختگی نمایش داده نمی‌شود. هر محصول یا خدمت فقط زمانی اضافه می‌شود که محتوای آن و روش تحویلش واقعاً آماده باشد.</p><div class="nums"><div><b>۰۱</b><span class="mute">مسئله مشخص</span></div><div><b>۰۲</b><span class="mute">روش اجرایی</span></div><div><b>۰۳</b><span class="mute">محدودیت روشن</span></div></div><a class="btn" href="resources.html">مشاهده منابع آماده</a></div><div class="thumb" style="background:linear-gradient(135deg,#dbe5ff,#f2f5ff);display:grid;place-items:center;color:#1f5bff;font-size:2rem;font-weight:800">DATA → CLARITY → ACTION</div></div></div></section>
+<section id="faq" style="background:var(--card)"><div class="wrap faq"><div class="sec-head"><h2>سوالات متداول</h2><p class="mute">درباره محتوای سایت و شیوه استفاده از آن.</p></div>
+<details><summary>آیا استفاده از منابع رایگان است؟</summary><p>راهنماها و ابزارهایی که در این نسخه منتشر شده‌اند رایگان و بدون نیاز به ثبت‌نام هستند. اگر محصول پولی اضافه شود، قیمت و شرایط آن جداگانه و شفاف اعلام خواهد شد.</p></details>
+<details><summary>آیا در سایت دوره ویدیویی ارائه می‌شود؟</summary><p>در حال حاضر خیر. تمرکز نسخه فعلی بر راهنماهای متنی، ابزارهای کوچک، چک‌لیست‌ها و الگوهای قابل استفاده است.</p></details>
+<details><summary>آیا پاسخ‌های هوش مصنوعی قابل اعتمادند؟</summary><p>نه لزوماً. برای همین یکی از راهنماهای سایت به بررسی ادعاها، منابع، محاسبات و محدودیت‌های خروجی AI اختصاص دارد.</p></details>
+<details><summary>از کجا شروع کنم؟</summary><p>اگر با فایل‌های متعدد و نامنظم کار می‌کنید، راهنمای سامان‌دهی فایل‌های Excel را شروع کنید. برای استفاده از AI، راهنمای ارزیابی خروجی را بخوانید.</p></details>
+<details><summary>آیا این سایت خدمات اجرایی و استقرار سازمانی ارائه می‌کند؟</summary><p>در نسخه فعلی خیر. سایت فعلاً یک کتابخانه محتوایی و ابزارهای مستقل است و خدماتی که نیازمند تیم اجرایی یا استقرار در محل باشند عرضه نمی‌کند.</p></details>
+</div></section>
 </main>
-<footer class="v3-footer"><div class="wd-container v3-footer-grid"><a class="brand" href="index.html"><span class="brand-mark">W</span><span>WORK<span class="brand-light"> DESIGN</span><small>MAKE WORK CLEARER</small></span></a><p>راهنماها و ابزارهای کاربردی برای کار روشن‌تر با داده و فناوری.</p><div><a href="resources.html">کتابخانه</a><a href="guides/excel-file-audit.html">راهنمای Excel</a><a href="guides/ai-output-review.html">راهنمای AI</a></div><small>© ۲۰۲۶ Work Design Studio</small></div></footer>
-<script src="assets/site.js"></script>
+<footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="index.html" style="opacity:1"><i></i>WORK DESIGN</a><p style="opacity:.8;margin-top:8px">از مسئله تا راه‌حل؛ راهنماها و ابزارهای کاربردی برای کار بهتر با داده و فناوری.</p></div>
+<div><h4>کتابخانه</h4><a href="resources.html">همه منابع</a><a href="resources.html#calculator">محاسبه‌گر</a><a href="resources.html#checklist">چک‌لیست</a></div>
+<div><h4>راهنماها</h4><a href="guides/excel-file-audit.html">فایل‌های Excel</a><a href="guides/ai-output-review.html">ارزیابی خروجی AI</a></div>
+<div><h4>حوزه‌ها</h4><a href="#paths">مدیریت داده</a><a href="#paths">تحلیل و تصمیم</a><a href="#paths">هوش مصنوعی</a></div>
+<div><h4>درباره سایت</h4><a href="#faq">سوالات متداول</a><a href="resources.html">منابع رایگان</a></div>
+<div><h4>شروع سریع</h4><a href="guides/excel-file-audit.html">راهنمای منتخب</a><a href="guides/ai-output-review.html">راهنمای AI</a></div>
+</div><div class="legal"><span>© ۲۰۲۶ Work Design Studio</span><span>راهنماها و ابزارهای کاربردی · بدون ثبت‌نام</span></div></div></footer>
+<script>
+(function(){
+var nav=document.getElementById('nav'),menu=nav&&nav.querySelector('.menu');
+if(menu&&nav){nav.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')})})}
+var typeButtons=[...document.querySelectorAll('[data-kind]')],topicButtons=[...document.querySelectorAll('[data-topic]')],cards=[...document.querySelectorAll('.resource-card')],empty=document.getElementById('resource-empty');
+var kind='all',topic='all';
+function apply(){var shown=0;cards.forEach(function(card){var ok=(kind==='all'||card.dataset.kind===kind)&&(topic==='all'||card.dataset.topic===topic);card.hidden=!ok;if(ok)shown++});if(empty)empty.hidden=shown!==0}
+typeButtons.forEach(function(b){b.addEventListener('click',function(){kind=b.dataset.kind;typeButtons.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});apply()})});
+topicButtons.forEach(function(b){b.addEventListener('click',function(){topic=b.dataset.topic;topicButtons.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});apply()})});
+})();
+</script>
 </body></html>
