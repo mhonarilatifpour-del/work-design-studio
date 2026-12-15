@@ -24,3 +24,6 @@ if(course&&document.querySelector('.curriculum')&&courseModules[selectedCourse])
 
 const coverTitles={excel:'EXCEL<br>FOUNDATIONS',powerbi:'POWER<br>BI',ai:'AI AT<br>WORK',sql:'SQL<br>ESSENTIALS',analysis:'THINK<br>ANALYTICALLY',workflow:'SMART<br>WORKFLOW'};
 if(course&&coverTitles[selectedCourse]){const cover=document.querySelector('.detail-cover strong');if(cover)cover.innerHTML=coverTitles[selectedCourse]}
+
+// Mobile navigation accessibility
+if(navToggle){navToggle.addEventListener('click',()=>navToggle.setAttribute('aria-expanded',nav.classList.contains('open')?'true':'false'));}
