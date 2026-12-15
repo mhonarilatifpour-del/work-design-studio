@@ -1,25 +1,29 @@
-# Work Design — Learning & Practical Tools MVP
+# Work Design Studio
 
-A Persian, RTL learning platform inspired by the information architecture of Maven Analytics, adapted for an independent creator and a self-serve digital business.
+کتابخانه‌ای فارسی از راهنماهای عملی، ابزارهای کوچک و چارچوب‌های تصمیم‌گیری برای کار بهتر با داده و هوش مصنوعی.
 
-## Experience architecture
-- Home: featured learning content, learning paths, featured courses, guided projects, showcase examples, learning method and FAQs.
-- Course catalog: searchable and filterable course cards with query-driven detail pages.
-- Learning paths: curated sequences by learner goal.
-- Guided projects: educational project briefs with synthetic-data disclosure.
-- Free resources: interactive time calculator, checklists and short AI literacy guide.
-- Pricing: free resources, one-time digital products/courses and a future small-team package.
+## نسخه منتشرشده
+https://mhonarilatifpour-del.github.io/work-design-studio/
 
-## Operating boundaries
-- Self-paced and downloadable content first.
-- No in-person consulting, client-site implementation, live workshops or recurring support commitments at launch.
-- No fake testimonials, customer logos, student counts or client case studies.
-- Project examples use synthetic data and are clearly labeled.
-- Payment, account management and private delivery are not active yet.
-- Paid files and customer information must never be placed in this public repository.
+## ساختار فعلی
+- `index.html`: صفحه اصلی و معرفی حوزه‌های محتوایی
+- `resources.html`: کتابخانه منابع و ابزارهای قابل استفاده
+- `guides/`: راهنماهای بلند و مرحله‌ای
+- `assets/site.css`: طراحی واکنش‌گرا و اجزای بصری
+- `assets/site.js`: رفتارهای تعاملی ابزارها و منو
+- `sitemap.xml` و `robots.txt`: فایل‌های پایه برای شناسایی صفحات توسط موتورهای جست‌وجو
 
-## Technology
-Static HTML, CSS and vanilla JavaScript. No build step is required. GitHub Pages deploys the site.
+## اصول انتشار محتوا
+1. هر مطلب باید یک مسئله مشخص و مخاطب روشن داشته باشد.
+2. عنوان، توضیح کوتاه، زمان تقریبی مطالعه، تاریخ/نسخه و مسیر دسته‌بندی را مشخص کنید.
+3. ادعاهای factual و داده‌های عددی باید منبع قابل بررسی داشته باشند.
+4. راهنما باید مراحل اجرایی، مثال، خطاهای رایج و چک‌لیست پایانی داشته باشد.
+5. ابزارها باید واقعاً کار کنند؛ اگر محاسبه یا عملکردی هنوز پیاده نشده، به‌عنوان ابزار آماده معرفی نشود.
+6. دوره، مدرس، نظر مشتری، آمار، قیمت یا محصول پولی ساختگی منتشر نشود.
+7. پس از افزودن صفحه، لینک آن را در `resources.html` و در صورت اهمیت در `index.html` اضافه کنید و نشانی آن را به `sitemap.xml` بیفزایید.
 
-## Local preview
-Open `index.html` in a browser. For local testing, keep the directory structure intact.
+## انتشار
+مخزن با GitHub Pages منتشر می‌شود. هر commit روی شاخه اصلی، گردش‌کار انتشار را اجرا می‌کند. پس از پایان موفق گردش‌کار، نسخه عمومی به‌روزرسانی می‌شود.
+
+## محدودیت‌های نسخه فعلی
+این نسخه یک وب‌سایت محتوایی ایستا است. در حال حاضر فروش آنلاین، حساب کاربری، پنل مدیریت، دریافت امن درخواست مشتری، درگاه پرداخت و سیستم مدیریت محتوا ندارد. برای اضافه‌کردن این قابلیت‌ها باید زیرساخت جداگانه و قابل نگهداری انتخاب شود؛ نباید فرم ظاهری بدون مقصد واقعی نمایش داده شود.
