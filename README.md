@@ -1,28 +1,25 @@
-# Work Design Studio — MVP
+# Work Design — Learning & Practical Tools MVP
 
-A Persian RTL website for practical self-serve tools and learning that help freelancers and small businesses simplify everyday work with digital tools and carefully used AI.
+A Persian, RTL learning platform inspired by the information architecture of Maven Analytics, adapted for an independent creator and a self-serve digital business.
 
-## Launch principle
-This is a solo-founder business. The first version must not depend on in-person consulting, client-site implementation, a delivery team, complex software, or continuous live support.
+## Experience architecture
+- Home: featured learning content, learning paths, featured courses, guided projects, showcase examples, learning method and FAQs.
+- Course catalog: searchable and filterable course cards with query-driven detail pages.
+- Learning paths: curated sequences by learner goal.
+- Guided projects: educational project briefs with synthetic-data disclosure.
+- Free resources: interactive time calculator, checklists and short AI literacy guide.
+- Pricing: free resources, one-time digital products/courses and a future small-team package.
 
-## Initial offer
-- Free interactive tools and short guides.
-- One-time digital kits with clear contents and outcomes.
-- Short, self-paced practical lessons.
-- No custom implementation, consulting packages, live workshops, or subscription at launch.
+## Operating boundaries
+- Self-paced and downloadable content first.
+- No in-person consulting, client-site implementation, live workshops or recurring support commitments at launch.
+- No fake testimonials, customer logos, student counts or client case studies.
+- Project examples use synthetic data and are clearly labeled.
+- Payment, account management and private delivery are not active yet.
+- Paid files and customer information must never be placed in this public repository.
 
-## Revenue path
-Free useful resource → relevant paid kit → optional self-paced learning bundle. Recurring subscriptions or higher-touch services are considered only after demand, capability, and support capacity are demonstrated.
+## Technology
+Static HTML, CSS and vanilla JavaScript. No build step is required. GitHub Pages deploys the site.
 
-## Website
-- `index.html`: Persian landing page and free time-cost calculator.
-- `assets/site.css`: responsive styling.
-- `assets/site.js`: calculator and mobile navigation.
-- `docs/business-model.md`: launch business model and boundaries.
-- `docs/product-roadmap.md`: staged product roadmap.
-
-## Status
-Static MVP foundation. No payment processing, customer database, private admin inbox, or lead form is active. Do not collect customer information or publish paid files in this public repository.
-
-## Run locally
-Open `index.html` in a browser. No build tools or server are required.
+## Local preview
+Open `index.html` in a browser. For local testing, keep the directory structure intact.
